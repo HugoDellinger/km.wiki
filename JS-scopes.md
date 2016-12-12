@@ -34,3 +34,20 @@ foo(); // 5 7 9
 ```
 Because of using let instead of var, b will belong only to the if statement and thus not to the whole foo() function's scope. Similarly, c belongs only to the while loop. Block scoping is very useful for managing your variable scopes in a more fine-grained fashion, which can make your code much easier to maintain over time.
 
+### IIFE function
+
+```js
+var a = 42;
+(function IIFE(){
+    var a = 10;
+    console.log( a );   // 10
+})();
+console.log( a );       // 42
+
+var x = (function IIFE(){
+    return 42;
+})();
+x;  // 42
+```
+
+Use this to call a function immediatly. It can also be used to use variables that won't affect the surrounding scope.  

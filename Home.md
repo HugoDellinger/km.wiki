@@ -4,3 +4,7 @@ Welcome to the km wiki!
 
 - [[Tmux]]
 - [[SSH]]
+
+#Javascript
+
+- [[Global JS resources]]

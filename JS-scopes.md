@@ -51,3 +51,22 @@ x;  // 42
 ```
 
 Use this to call a function immediatly. It can also be used to use variables that won't affect the surrounding scope.  
+
+###Modules
+```js
+function User(){
+    var username, password;
+    function doLogin(user,pw) {
+        username = user;
+        password = pw;
+        // do the rest of the login work
+    }
+    var publicAPI = {
+        login: doLogin
+    };
+    return publicAPI;
+}
+// create a `User` module instance
+var fred = User();
+fred.login( "fred", "12Battery34!" );
+```

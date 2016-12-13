@@ -9,6 +9,7 @@ Welcome to the km wiki!
 #Javascript
 
 - [[Global JS resources]]
+- [[String functions]]
 
 #Database
 

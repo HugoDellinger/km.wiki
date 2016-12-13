@@ -9,3 +9,10 @@ Welcome to the km wiki!
 #Javascript
 
 - [[Global JS resources]]
+
+#Database
+
+## PgSQL
+
+- [[SQL CRUD queries]]
+

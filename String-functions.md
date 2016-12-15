@@ -10,3 +10,8 @@ var string = "foo",
     expr= "/oo/";
 string.match(expr);
 ```
+
+###Replace
+```js
+str.replace(regexp|substr, newSubStr|function)
+```

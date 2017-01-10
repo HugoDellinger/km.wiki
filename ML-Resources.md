@@ -1,0 +1,2 @@
+- http://deeplearning.stanford.edu/
+- 

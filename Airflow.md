@@ -1,0 +1,1 @@
+KILL the server : sudo pkill -9 -f "gunicorn"        

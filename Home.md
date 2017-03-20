@@ -1,22 +1,22 @@
 Welcome to the km wiki!
 
-#Server Admin
+# Server Admin
 
 - [[Tmux]]
 - [[SSH]]
 - [[ZSH]]
 
-#Javascript
+# Javascript
 
 - [[Global JS resources]]
 - [[String functions]]
 
-#Database
+# Database
 
 ## PgSQL
 
 - [[SQL CRUD queries]]
 
-#Project
+# Project
 
 - [[Turf project]]
